@@ -1,6 +1,6 @@
-package com.careem.rideintel.dto;
+package com.nifrawahaj.rideintel.dto;
 
-import com.careem.rideintel.model.Ride;
+import com.nifrawahaj.rideintel.model.Ride;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

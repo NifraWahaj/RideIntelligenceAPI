@@ -119,7 +119,7 @@ PATCH /api/v1/rides/7/complete
 
 ```
 src/
-├── main/java/com/careem/rideintel/
+├── main/java/com/nifrawahaj/rideintel/
 │   ├── controller/        # REST controllers (Ride, Analytics)
 │   ├── service/           # Business logic + AnomalyDetectionService
 │   ├── repository/        # Spring Data JPA repos with custom JPQL

@@ -1,6 +1,6 @@
-package com.careem.rideintel.controller;
+package com.nifrawahaj.rideintel.controller;
 
-import com.careem.rideintel.dto.RideDTOs;
+import com.nifrawahaj.rideintel.dto.RideDTOs;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

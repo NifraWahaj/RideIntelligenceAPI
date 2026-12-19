@@ -11,7 +11,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.careem</groupId>
+    <groupId>com.nifrawahaj</groupId>
     <artifactId>ride-intelligence-api</artifactId>
     <version>1.0.0</version>
     <name>Ride Intelligence API</name>

@@ -1,11 +1,11 @@
-package com.careem.rideintel.service;
+package com.nifrawahaj.rideintel.service;
 
-import com.careem.rideintel.dto.RideDTOs;
-import com.careem.rideintel.exception.ResourceNotFoundException;
-import com.careem.rideintel.model.AnomalyFlag;
-import com.careem.rideintel.model.Ride;
-import com.careem.rideintel.repository.AnomalyFlagRepository;
-import com.careem.rideintel.repository.RideRepository;
+import com.nifrawahaj.rideintel.dto.RideDTOs;
+import com.nifrawahaj.rideintel.exception.ResourceNotFoundException;
+import com.nifrawahaj.rideintel.model.AnomalyFlag;
+import com.nifrawahaj.rideintel.model.Ride;
+import com.nifrawahaj.rideintel.repository.AnomalyFlagRepository;
+import com.nifrawahaj.rideintel.repository.RideRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

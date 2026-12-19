@@ -1,4 +1,4 @@
-package com.careem.rideintel.exception;
+package com.nifrawahaj.rideintel.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

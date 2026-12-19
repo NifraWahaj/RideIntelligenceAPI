@@ -1,7 +1,7 @@
-package com.careem.rideintel.controller;
+package com.nifrawahaj.rideintel.controller;
 
-import com.careem.rideintel.dto.RideDTOs;
-import com.careem.rideintel.service.RideService;
+import com.nifrawahaj.rideintel.dto.RideDTOs;
+import com.nifrawahaj.rideintel.service.RideService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.http.HttpStatus;

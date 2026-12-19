@@ -1,4 +1,4 @@
-package com.careem.rideintel.exception;
+package com.nifrawahaj.rideintel.exception;
 
 public class ResourceNotFoundException extends RuntimeException {
     public ResourceNotFoundException(String message) {

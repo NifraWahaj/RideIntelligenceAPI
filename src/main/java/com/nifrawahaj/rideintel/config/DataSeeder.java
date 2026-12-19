@@ -1,8 +1,8 @@
-package com.careem.rideintel.config;
+package com.nifrawahaj.rideintel.config;
 
-import com.careem.rideintel.model.Ride;
-import com.careem.rideintel.repository.RideRepository;
-import com.careem.rideintel.service.AnomalyDetectionService;
+import com.nifrawahaj.rideintel.model.Ride;
+import com.nifrawahaj.rideintel.repository.RideRepository;
+import com.nifrawahaj.rideintel.service.AnomalyDetectionService;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

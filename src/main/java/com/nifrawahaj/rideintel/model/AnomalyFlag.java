@@ -1,4 +1,4 @@
-package com.careem.rideintel.model;
+package com.nifrawahaj.rideintel.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
